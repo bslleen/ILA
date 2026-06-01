@@ -1,0 +1,14 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env*.local
+
+# Backend
+backend/.env
+backend/ila-server
+backend/*.exe
+
+# OS
+.DS_Store
+**/.DS_Store

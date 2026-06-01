@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs -I{} sh -c 'echo \"PID: {}, port:\"; lsof -Pan -p {} -i 2>/dev/null | grep LISTEN')",
+      "Bash(awk '{print $2, $11, $12, $13}')",
+      "Bash(pg_isready)",
+      "Bash(psql --version)",
+      "Bash(brew services *)",
+      "Read(//usr/local/bin/**)",
+      "Bash(find /usr /opt /Applications -name \"psql\" -type f 2>/dev/null | head -5; find /usr /opt -name \"pg_isready\" 2>/dev/null | head -3)",
+      "Read(//usr/**)",
+      "Bash(brew list *)",
+      "Read(//opt/homebrew/opt/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/linaboussiala/ila-backend"
+    ]
+  }
+}
